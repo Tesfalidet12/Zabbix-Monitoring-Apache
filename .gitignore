@@ -1,0 +1,14 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs & sensitive config backups
+*.log
+*.bak
+zabbix_server.conf
+zabbix.conf.php
